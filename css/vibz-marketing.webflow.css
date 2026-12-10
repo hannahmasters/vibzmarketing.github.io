@@ -1918,8 +1918,6 @@ figcaption {
 }
 
 .master-gallery-marquee {
-  grid-column-gap: 24px;
-  grid-row-gap: 24px;
   flex-flow: row;
   align-items: center;
   margin-top: 105px;
@@ -1930,7 +1928,8 @@ figcaption {
 .single-gallery-images {
   grid-column-gap: 24px;
   grid-row-gap: 24px;
-  flex: none;
+  flex: 1 0 auto;
+  justify-content: space-between;
   align-items: center;
   height: 410px;
   display: flex;
@@ -1947,18 +1946,18 @@ figcaption {
 .image-wrap-gallery-regular {
   border: 1px solid var(--black);
   border-radius: 16px;
+  flex: none;
+  width: 308px;
   height: 100%;
   overflow: hidden;
 }
 
 .gallery-images-wrap {
-  grid-column-gap: 24px;
-  grid-row-gap: 24px;
+  flex: none;
+  min-width: 100%;
+  /* Include the gap after the last photo in Webflow's 100% loop distance. */
+  padding-right: 24px;
   display: flex;
-}
-
-.gallery-images-wrap._2 {
-  display: none;
 }
 
 .carousel-button {
